@@ -1,5 +1,37 @@
 # Changelog
 
+## [1.3.0](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/compare/v1.2.3...v1.3.0) (2026-12-09)
+
+
+### Features
+
+* **ci:** add pypi safety gate and workflow_dispatch to release workflow ([bc77849](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/bc77849d8f8d39abc720eb8f69198695aa4b7dde))
+* **ci:** adicionar publicação atômica no PyPI e Gate de Segurança ao Release Please ([be2cae0](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/be2cae00a08d0e59b77e35200db9dec755a9ce8b))
+* **ci:** automate pypi publishing directly in release please workflow ([fab1f77](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/fab1f773148b83cf114f50c44938b394c408b66a))
+* **security:** processa e tipa as metricas de seguranca do SonarQube e do SCM ([#19](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/issues/19)) ([a162a2a](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/a162a2ac4a730f0292e9b508b25ab307ea4fc976))
+
+
+### Bug Fixes
+
+* **ci:** fixa gh-action-pypi-publish no SHA da v1.12.4 ([71e05e2](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/71e05e258508d1c7c1ce27359f435651af663692))
+* **ci:** fixa gh-action-pypi-publish no SHA da v1.12.4 ([226f020](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/226f020b1e7d2cdbd22cfcfaeb9aeedbf18f3b1c))
+* **ci:** update pypa/gh-action-pypi-publish to verified v1.12.4 SHA ([32b63a3](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/32b63a365b6c05b824b45637fc0c9eb0c5f8eb99))
+* corrige tratamento de erro na requisição à API do GitHub ([d8e54e6](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/d8e54e6e18753af0718110ff1fec59e639a035bd))
+* **coverage:** ajusta relatórios e coleta de métricas do Parser ([#17](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/issues/17)) ([e6fb286](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/e6fb28640b91f12436eb00e2abfe0d5fee1487ae))
+* **deps:** limita pandas a versões abaixo da 3 ([f5571bc](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/f5571bc0e1f35485f8a2ba844ccf65ae31b310f9))
+* **github:** falha de rede vira GithubConnectionError em vez de métricas zeradas ([#20](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/issues/20)) ([ca5fb7e](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/ca5fb7e026b1c67c4fd6914d26d108778523db05))
+* **quality:** violações critical e cobertura ≥ 90% no Parser (QA-07, QA-12) ([#18](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/issues/18)) ([2954c7a](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/2954c7a0396bf2bd98701076c39b0dbfa629bdf2))
+
+
+### Reverts
+
+* **security:** remove a extração das métricas de segurança ([#22](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/issues/22)) ([5671c1d](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/5671c1d5f7cb4ea61deb9b5456370bcafded3e6c))
+
+
+### Documentation
+
+* [TASK32.04] tira a referência ao fork 2026.1 do PUBLISHING ([#24](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/issues/24)) ([e64cd0d](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/commit/e64cd0deba37bb12a44662e00783734fb057fc10))
+
 ## [1.2.3](https://github.com/fga-eps-mds/MeasureSoftGram-Parser/compare/v1.1.0...v1.2.3) (2026-09-28)
 
 
